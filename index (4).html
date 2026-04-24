@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Saloni Koli — B.Tech CSE Student, Cyber Security Enthusiast, Java Full Stack Developer at RIT Ishwarpur"/>
+  <meta property="og:title" content="Saloni Koli | Portfolio"/>
+  <meta property="og:description" content="B.Tech CSE · RIT Ishwarpur · Cyber Security · Full Stack Dev"/>
+  <title>Saloni Koli | Portfolio</title>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════════════
+     NAVBAR
+══════════════════════════════════════════════════════════ -->
+<nav id="navbar">
+  <button class="nav-logo" data-page="home">S<span>K</span>.</button>
+
+  <div class="nav-links">
+    <button class="nav-link active" data-page="home">
+      <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      Home
+    </button>
+    <button class="nav-link" data-page="about">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+      About
+    </button>
+    <button class="nav-link" data-page="opportunity">
+      <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+      Opportunity
+    </button>
+  </div>
+
+  <button class="hamburger" aria-label="Menu">
+    <svg viewBox="0 0 24 24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+  </button>
+</nav>
+
+<!-- Mobile menu -->
+<div class="mobile-menu">
+  <button class="mobile-link active" data-page="home">🏠 Home</button>
+  <button class="mobile-link" data-page="about">👤 About</button>
+  <button class="mobile-link" data-page="opportunity">✦ Opportunity</button>
+</div>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     HOME
+══════════════════════════════════════════════════════════ -->
+<section class="page" id="home">
+  <div class="hero-wrap">
+
+    <!-- Photo -->
+    <div class="photo-ring">
+      <img src="assets/profile.jpg" alt="Saloni Koli — profile photo"/>
+    </div>
+
+    <!-- Name -->
+    <h1 class="hero-name">Saloni <span class="neon">Koli</span></h1>
+
+    <!-- Typing role -->
+    <div class="typing-row">
+      <span class="typing-dot"></span>
+      <span class="typing-text"><span id="typing-text"></span><span class="cursor">|</span></span>
+    </div>
+
+    <!-- Bio -->
+    <p class="hero-bio">
+      B.Tech CSE student at <strong>RIT Ishwarpur</strong> · Passionate about securing digital frontiers,
+      building scalable full-stack apps, and exploring product thinking.
+    </p>
+
+    <!-- CTA buttons -->
+    <div class="hero-cta">
+      <button class="btn btn-neon" data-page="about">Explore About</button>
+      <button class="btn btn-outline" data-page="opportunity">Opportunity</button>
+    </div>
+
+    <!-- Spark pills -->
+    <div class="spark-grid">
+      <span class="pill pill-cyan">Enthusiastic</span>
+      <span class="pill pill-purple">Upcoming Cyber Security Tester</span>
+      <span class="pill pill-cyan">Java Full Stack Developer</span>
+      <span class="pill pill-pink">Web Developer</span>
+      <span class="pill pill-purple">Wannabe Product Developer</span>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════════════════════
+     ABOUT
+══════════════════════════════════════════════════════════ -->
+<section class="page" id="about">
+  <div class="container about-inner">
+
+    <!-- Section header -->
+    <p class="sec-eye">Who I Am</p>
+    <h2 class="sec-title">About Me</h2>
+    <div class="sec-rule"></div>
+
+    <!-- Bio -->
+    <div class="card bio-card">
+      Hello! I'm <strong class="neon">Saloni Santosh Koli</strong>, a second-year B.Tech Computer Science
+      student at <strong class="neon">Rajarambapu Institute of Technology (RIT), Ishwarpur</strong>.
+      I'm deeply curious about <strong class="neon">cybersecurity</strong>, full-stack development,
+      and how technology can solve real-world problems. I participated in the
+      <strong class="neon">All-Women CTF 2026</strong> at IIIT Pune and the
+      <strong class="neon">SmartCops Hackathon</strong> organized by Sangli Police.
+      From building IoT prototypes with Arduino to developing enterprise Java web applications —
+      every project, internship, and competition has shaped me into a more confident and capable engineer.
+    </div>
+
+    <!-- Academic Journey -->
+    <p class="sec-eye">Academic Journey</p>
+    <h3 class="sec-title" style="font-size:24px;margin-bottom:20px">Education</h3>
+
+    <div class="acad-grid">
+      <div class="card acad-card">
+        <div class="acad-yr">2019 – 2022</div>
+        <div class="acad-label">10th Standard</div>
+        <div class="acad-sub">Samdoli High School, Samdoli</div>
+        <div class="acad-score">94.40%</div>
+      </div>
+      <div class="card acad-card">
+        <div class="acad-yr">2022 – 2024</div>
+        <div class="acad-label">12th Standard</div>
+        <div class="acad-sub">L.G.R. Purohit Kanya Prashala, Sangli</div>
+        <div class="acad-score">79.50%</div>
+      </div>
+      <div class="card acad-card">
+        <div class="acad-yr">2024</div>
+        <div class="acad-label">MHT-CET</div>
+        <div class="acad-sub">Maharashtra Common Entrance Test</div>
+        <div class="acad-score">93.50 %ile</div>
+      </div>
+      <div class="card acad-card highlight">
+        <div class="acad-yr">2024 – Present</div>
+        <div class="acad-label">B.Tech CSE</div>
+        <div class="acad-sub">RIT Ishwarpur · 2nd Year</div>
+        <div class="acad-score">8.40 CGPA</div>
+      </div>
+    </div>
+
+    <!-- Projects -->
+    <p class="sec-eye">What I've Built</p>
+    <h3 class="sec-title" style="font-size:24px;margin-bottom:24px">Projects &amp; Certifications</h3>
+
+    <div class="proj-grid">
+
+      <!-- 1. EEDP Transporter -->
+      <div class="card proj-card">
+        <div class="proj-thumb">
+          <span>⚡</span>
+          <div class="proj-thumb-overlay">
+            <p>Solar + battery powered self-balancing transporter. MPU6050 accelerometer, Arduino Uno, DC motors &amp; L298 driver. Built for Engineering Prototypes Exhibition 2024–25.</p>
+          </div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-tag">1st Year · EEDP Exhibition</div>
+          <div class="proj-name">Hybrid Power Self-Balancing Transporter</div>
+          <div class="tech-row">
+            <span class="tb tb-cyan">Arduino</span>
+            <span class="tb tb-cyan">MPU6050</span>
+            <span class="tb tb-cyan">L298</span>
+            <span class="tb tb-cyan">Solar</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. Carbon Bricks -->
+      <div class="card proj-card">
+        <div class="proj-thumb">
+          <img src="assets/carbon_bricks.jpg" alt="Carbon Capturing Bricks project"/>
+          <div class="proj-thumb-overlay">
+            <p>Eco-friendly bricks with biochar to sequester CO₂. Arduino + MQ-135 measures real-time carbon levels. RIT CSE Environmental Science Project, 2nd year.</p>
+          </div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-tag">2nd Year · EVS Project</div>
+          <div class="proj-name">Carbon Capturing Bricks</div>
+          <div class="tech-row">
+            <span class="tb tb-cyan">Arduino</span>
+            <span class="tb tb-cyan">MQ-135</span>
+            <span class="tb tb-cyan">LCD</span>
+            <span class="tb tb-cyan">Biochar</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. Visitor Management -->
+      <div class="card proj-card">
+        <div class="proj-thumb">
+          <span>🏛</span>
+          <div class="proj-thumb-overlay">
+            <p>Built at SmartCops Hackathon by Sangli Police. Tracks institutional visitors with real-time dashboards and role-based access control.</p>
+          </div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-tag">SmartCops Hackathon</div>
+          <div class="proj-name">Visitor Management System</div>
+          <div class="tech-row">
+            <span class="tb tb-cyan">Java</span>
+            <span class="tb tb-cyan">Spring Boot</span>
+            <span class="tb tb-cyan">MySQL</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. Library Management -->
+      <div class="card proj-card">
+        <div class="proj-thumb" style="background:linear-gradient(135deg,#060a20,#040318)">
+          <span>📚</span>
+          <div class="proj-thumb-overlay">
+            <p>Java Swing GUI for library operations — book inventory, member records, search, fine computation, issue &amp; return tracking via JDBC + MySQL.</p>
+          </div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-tag">Mini Project · Java</div>
+          <div class="proj-name">Library Management System</div>
+          <div class="tech-row">
+            <span class="tb tb-cyan">Java Swing</span>
+            <span class="tb tb-cyan">JDBC</span>
+            <span class="tb tb-cyan">MySQL</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5. Java Full Stack Cert -->
+      <div class="card proj-card cert cert-purple">
+        <div class="proj-thumb cert-img">
+          <img src="assets/java_cert.jpg" alt="Java Full Stack Internship Certificate"/>
+        </div>
+        <div class="proj-body">
+          <div class="cert-tag cert-tag-purple">🏅 Certificate · EduSkills</div>
+          <div class="proj-name cert-name-purple">Java Full Stack Internship</div>
+          <p style="font-size:12px;color:#94a3b8;line-height:1.6;margin-bottom:8px">
+            10-week EduSkills Academy program · Issued March 30, 2026 · Spring Boot, Hibernate, MySQL, Git, Bootstrap.
+          </p>
+          <div class="tech-row">
+            <span class="tb tb-purple">Spring Boot</span>
+            <span class="tb tb-purple">Hibernate</span>
+            <span class="tb tb-purple">MySQL</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6. Cyber Security Cert -->
+      <div class="card proj-card cert cert-cyan">
+        <div class="proj-thumb cert-img">
+          <img src="assets/paloalto_cert.jpg" alt="Palo Alto Cybersecurity Certificate"/>
+        </div>
+        <div class="proj-body">
+          <div class="cert-tag cert-tag-cyan">🛡 Certificate · Palo Alto Networks</div>
+          <div class="proj-name cert-name-cyan">Cybersecurity Virtual Internship</div>
+          <p style="font-size:12px;color:#94a3b8;line-height:1.6;margin-bottom:8px">
+            10-week AICTE–EduSkills internship · July–September 2025 · Grade A · Supported by Palo Alto Networks.
+          </p>
+          <div class="tech-row">
+            <span class="tb tb-cyan">Palo Alto</span>
+            <span class="tb tb-cyan">AICTE</span>
+            <span class="tb tb-cyan">Grade A</span>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /proj-grid -->
+
+    <!-- Events heading -->
+    <p class="sec-eye">Events Attended</p>
+    <h3 class="sec-title" style="font-size:24px;margin-bottom:24px">Moments &amp; Highlights</h3>
+
+  </div><!-- /container -->
+
+  <!-- Full-width event slider -->
+  <div class="slider-section">
+    <div class="slider-track" id="sliderTrack"></div>
+  </div>
+
+</section><!-- /about -->
+
+
+<!-- ══════════════════════════════════════════════════════════
+     OPPORTUNITY
+══════════════════════════════════════════════════════════ -->
+<section class="page" id="opportunity">
+  <div class="container opp-inner">
+
+    <p class="sec-eye">Interests &amp; Passions</p>
+    <h2 class="sec-title">Opportunity</h2>
+    <div class="sec-rule"></div>
+
+    <!-- Constellation diagram -->
+    <div class="constellation" style="margin-bottom:44px">
+      <svg viewBox="0 0 800 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;min-width:380px">
+        <defs>
+          <filter id="glow">
+            <feGaussianBlur stdDeviation="4" result="b"/>
+            <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+          </filter>
+        </defs>
+
+        <!-- Connection lines -->
+        <line x1="400" y1="210" x2="155" y2="100" stroke="rgba(0,240,255,0.15)" stroke-width="1.5" stroke-dasharray="5 4"><animate attributeName="stroke-dashoffset" values="0;-18" dur="2s" repeatCount="indefinite"/></line>
+        <line x1="400" y1="210" x2="645" y2="100" stroke="rgba(0,240,255,0.15)" stroke-width="1.5" stroke-dasharray="5 4"><animate attributeName="stroke-dashoffset" values="0;-18" dur="2.4s" repeatCount="indefinite"/></line>
+        <line x1="400" y1="210" x2="140" y2="320" stroke="rgba(124,58,237,0.2)" stroke-width="1.5" stroke-dasharray="5 4"><animate attributeName="stroke-dashoffset" values="0;-18" dur="1.8s" repeatCount="indefinite"/></line>
+        <line x1="400" y1="210" x2="660" y2="320" stroke="rgba(74,222,128,0.2)" stroke-width="1.5" stroke-dasharray="5 4"><animate attributeName="stroke-dashoffset" values="0;-18" dur="2.2s" repeatCount="indefinite"/></line>
+        <line x1="400" y1="210" x2="400" y2="48" stroke="rgba(251,191,36,0.2)" stroke-width="1.5" stroke-dasharray="5 4"><animate attributeName="stroke-dashoffset" values="0;-18" dur="1.6s" repeatCount="indefinite"/></line>
+        <line x1="400" y1="210" x2="768" y2="210" stroke="rgba(0,240,255,0.1)" stroke-width="1" stroke-dasharray="5 4"><animate attributeName="stroke-dashoffset" values="0;-18" dur="3s" repeatCount="indefinite"/></line>
+        <line x1="400" y1="210" x2="32" y2="210" stroke="rgba(124,58,237,0.1)" stroke-width="1" stroke-dasharray="5 4"><animate attributeName="stroke-dashoffset" values="0;-18" dur="3s" repeatCount="indefinite"/></line>
+
+        <!-- Centre node -->
+        <circle cx="400" cy="210" r="50" fill="rgba(0,240,255,0.08)" stroke="#00f0ff" stroke-width="1.5" filter="url(#glow)">
+          <animate attributeName="r" values="48;53;48" dur="3s" repeatCount="indefinite"/>
+        </circle>
+        <text x="400" y="206" text-anchor="middle" fill="#00f0ff" font-size="13" font-family="Syne,sans-serif" font-weight="700">Saloni</text>
+        <text x="400" y="223" text-anchor="middle" fill="rgba(0,240,255,0.6)" font-size="10" font-family="DM Sans,sans-serif">CSE · RIT</text>
+
+        <!-- Cybersecurity -->
+        <circle cx="155" cy="100" r="52" fill="rgba(124,58,237,0.1)" stroke="#7c3aed" stroke-width="1.5"/>
+        <text x="155" y="95"  text-anchor="middle" font-size="18">🔐</text>
+        <text x="155" y="111" text-anchor="middle" fill="#a78bfa" font-size="11" font-family="Syne,sans-serif" font-weight="700">Cyber</text>
+        <text x="155" y="125" text-anchor="middle" fill="#a78bfa" font-size="10" opacity=".75">Security</text>
+
+        <!-- Full Stack Dev -->
+        <circle cx="645" cy="100" r="52" fill="rgba(0,240,255,0.08)" stroke="#00f0ff" stroke-width="1.5"/>
+        <text x="645" y="95"  text-anchor="middle" font-size="18">🖥</text>
+        <text x="645" y="111" text-anchor="middle" fill="#00f0ff" font-size="11" font-family="Syne,sans-serif" font-weight="700">Full Stack</text>
+        <text x="645" y="125" text-anchor="middle" fill="#00f0ff" font-size="10" opacity=".75">Dev</text>
+
+        <!-- Product Thinking -->
+        <circle cx="140" cy="320" r="48" fill="rgba(244,114,182,0.08)" stroke="#f472b6" stroke-width="1.5"/>
+        <text x="140" y="316" text-anchor="middle" font-size="18">💡</text>
+        <text x="140" y="332" text-anchor="middle" fill="#f472b6" font-size="11" font-family="Syne,sans-serif" font-weight="700">Product</text>
+        <text x="140" y="346" text-anchor="middle" fill="#f472b6" font-size="10" opacity=".75">Thinking</text>
+
+        <!-- CTF -->
+        <circle cx="660" cy="320" r="48" fill="rgba(74,222,128,0.06)" stroke="#4ade80" stroke-width="1.5"/>
+        <text x="660" y="316" text-anchor="middle" font-size="18">🚩</text>
+        <text x="660" y="332" text-anchor="middle" fill="#4ade80" font-size="11" font-family="Syne,sans-serif" font-weight="700">CTF</text>
+        <text x="660" y="346" text-anchor="middle" fill="#4ade80" font-size="10" opacity=".75">Competitions</text>
+
+        <!-- ML / AI -->
+        <circle cx="400" cy="48" r="34" fill="rgba(251,191,36,0.07)" stroke="#fbbf24" stroke-width="1.5"/>
+        <text x="400" y="44" text-anchor="middle" font-size="15">🤖</text>
+        <text x="400" y="59" text-anchor="middle" fill="#fbbf24" font-size="10" font-family="Syne,sans-serif" font-weight="700">ML / AI</text>
+
+        <!-- IoT -->
+        <circle cx="768" cy="210" r="32" fill="rgba(103,232,249,0.07)" stroke="#67e8f9" stroke-width="1.5"/>
+        <text x="768" y="206" text-anchor="middle" font-size="15">⚙️</text>
+        <text x="768" y="222" text-anchor="middle" fill="#67e8f9" font-size="10" font-family="Syne,sans-serif" font-weight="700">IoT</text>
+
+        <!-- Open Source -->
+        <circle cx="32" cy="210" r="32" fill="rgba(167,139,250,0.07)" stroke="#a78bfa" stroke-width="1.5"/>
+        <text x="32" y="206" text-anchor="middle" font-size="15">🌐</text>
+        <text x="32" y="222" text-anchor="middle" fill="#a78bfa" font-size="10" font-family="Syne,sans-serif" font-weight="700">Open Src</text>
+      </svg>
+    </div>
+
+    <!-- Hobbies -->
+    <p class="sec-eye">Hobbies</p>
+    <h3 class="sec-title" style="font-size:22px;margin-bottom:20px">Beyond Code</h3>
+
+    <div class="hobbies-grid">
+      <div class="card hob-card">
+        <div class="hob-icon">📖</div>
+        <div class="hob-name">Reading</div>
+        <div class="hob-desc">Tech books, self-improvement, and cyber crime thrillers</div>
+      </div>
+      <div class="card hob-card">
+        <div class="hob-icon">🎨</div>
+        <div class="hob-name">Creative Design</div>
+        <div class="hob-desc">UI/UX exploration, poster creation, and visual storytelling</div>
+      </div>
+      <div class="card hob-card">
+        <div class="hob-icon">🏋️</div>
+        <div class="hob-name">Fitness</div>
+        <div class="hob-desc">Morning routines, yoga, and staying active for mental clarity</div>
+      </div>
+      <div class="card hob-card">
+        <div class="hob-icon">🌱</div>
+        <div class="hob-name">Learning</div>
+        <div class="hob-desc">Always upskilling — courses, workshops, and certifications</div>
+      </div>
+    </div>
+
+    <!-- Contact -->
+    <div class="contact-box">
+      <h2 class="contact-big">Searching <span class="neon">Saloni?</span></h2>
+      <p class="contact-sub">Let's connect — open to opportunities, collaborations, and conversations.</p>
+
+      <div class="contact-grid">
+        <a class="contact-card" href="tel:9529551510">
+          <div class="contact-icon">📱</div>
+          <div class="contact-lbl">Phone</div>
+          <div class="contact-val">9529551510</div>
+        </a>
+        <a class="contact-card" href="mailto:salonikoli1205@gmail.com">
+          <div class="contact-icon">📧</div>
+          <div class="contact-lbl">Email</div>
+          <div class="contact-val">salonikoli1205@gmail.com</div>
+        </a>
+        <a class="contact-card" href="https://www.linkedin.com/in/saloni-koli-659177353" target="_blank" rel="noopener">
+          <div class="contact-icon">💼</div>
+          <div class="contact-lbl">LinkedIn</div>
+          <div class="contact-val neon">Saloni Koli →</div>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-end">© 2026 Saloni Santosh Koli · RIT Ishwarpur · B.Tech CSE</div>
+
+  </div>
+</section><!-- /opportunity -->
+
+<script src="js/main.js"></script>
+</body>
+</html>
